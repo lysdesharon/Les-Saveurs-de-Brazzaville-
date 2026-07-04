@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Restaurant Congolais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--  NAVIGATION  -->
+    <header>
+
+        <h1>Restaurant Le Goût du Congo</h1>
+
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="#entrees">Entrées</a></li>
+                <li><a href="#plats">Plats</a></li>
+                <li><a href="#desserts">Desserts</a></li>
+                <li><a href="#boissons">Boissons</a></li>
+                <li><a href="#special">Spécial du jour</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!--  ENTREES  -->
+        <section id="entrees">
+
+            <h2>Entrées</h2>
+
+            <article>
+                <h3>Samoussa au poulet</h3>
+                <img src="images/samoussa.jpg" alt="Samoussa croustillant au poulet">
+                <p>Beignets croustillants farcis au poulet épicé.</p>
+                <p><strong>Prix :</strong> 2 000 FCFA</p>
+                <p><strong>Ingrédients :</strong> poulet, pâte, oignons, épices</p>
+            </article>
+
+            <article>
+                <h3>Frites plantain</h3>
+                <img src="images/plantain.jpg" alt="Frites de banane plantain">
+                <p>Banane plantain frite dorée et croustillante.</p>
+                <p><strong>Prix :</strong> 1 500 FCFA</p>
+                <p><strong>Ingrédients :</strong> plantain, huile, sel</p>
+            </article>
+
+        </section>
+
+        <!--  PLATS  -->
+        <section id="plats">
+
+            <h2>Plats principaux</h2>
+
+            <article>
+                <h3>Poulet Moambe</h3>
+                <img src="images/moambe.jpg" alt="Poulet sauce moambe">
+                <p>Plat traditionnel congolais à base de sauce arachide.</p>
+                <p><strong>Prix :</strong> 6 000 FCFA</p>
+                <p><strong>Ingrédients :</strong> poulet, pâte d’arachide, huile de palme</p>
+            </article>
+
+            <article>
+                <h3>Liboké de poisson</h3>
+                <img src="images/liboke.jpg" alt="Poisson liboké cuit dans feuille de bananier">
+                <p>Poisson cuit dans des feuilles de bananier avec épices locales.</p>
+                <p><strong>Prix :</strong> 7 000 FCFA</p>
+                <p><strong>Ingrédients :</strong> poisson, tomate, oignon, épices</p>
+            </article>
+
+            <table border="1" aria-label="Tableau des prix des plats">
+                <thead>
+                    <tr>
+                        <th>Plat</th>
+                        <th>Prix</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Poulet Moambe</td>
+                        <td>6 000 FCFA</td>
+                    </tr>
+                    <tr>
+                        <td>Liboké de poisson</td>
+                        <td>7 000 FCFA</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <!--  DESSERTS  -->
+        <section id="desserts">
+
+            <h2>Desserts</h2>
+
+            <article>
+                <h3>Beignets sucrés</h3>
+                <p>Beignets moelleux saupoudrés de sucre.</p>
+                <p>Prix : 1 000 FCFA</p>
+            </article>
+
+            <article>
+                <h3>Salade de fruits tropicaux</h3>
+                <p>Mélange de fruits frais du Congo.</p>
+                <p>Prix : 2 000 FCFA</p>
+            </article>
+
+        </section>
+
+        <!--  BOISSONS  -->
+        <section id="boissons">
+
+            <h2>Boissons</h2>
+
+            <ul>
+                <li>Jus de gingembre - 1 000 FCFA</li>
+                <li>Jus de bissap - 1 000 FCFA</li>
+                <li>Boisson gazeuse - 800 FCFA</li>
+            </ul>
+
+        </section>
+
+        <!--  SPECIAL DU JOUR  -->
+        <section id="special">
+
+            <h2>Spécial du jour</h2>
+
+            <article aria-label="plat spécial du jour">
+                <h3>Poisson braisé royal</h3>
+                <p>Poisson entier grillé accompagné de sauce pimentée maison.</p>
+                <p><strong>Prix :</strong> 8 000 FCFA</p>
+            </article>
+
+        </section>
+
+        <!--  HORAIRES  -->
+        <section>
+
+            <h2>Horaires d'ouverture</h2>
+
+            <dl>
+                <dt>Lundi - Vendredi</dt>
+                <dd>10h00 - 22h00</dd>
+
+                <dt>Samedi</dt>
+                <dd>11h00 - 23h00</dd>
+
+                <dt>Dimanche</dt>
+                <dd>12h00 - 21h00</dd>
+            </dl>
+
+        </section>
+
+        <!--  RESERVATION  -->
+        <section id="reservation">
+
+            <h2>Réservation</h2>
+
+            <form aria-label="formulaire de réservation">
+
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="tel">Téléphone</label>
+                <input type="tel" id="tel" name="tel" required>
+
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="heure">Heure</label>
+                <input type="time" id="heure" name="heure" required>
+
+                <label for="personnes">Nombre de personnes</label>
+                <input type="number" id="personnes" name="personnes" min="1" required>
+
+                <button type="submit">Réserver</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!--  FOOTER  -->
+    <footer>
+        <p>Restaurant Le Goût du Congo - Contact : +242 06 955 29 79</p>
+        <p> 2026 Tous droits réservés</p>
+
+    </footer>
+
+</body>
+
+</html>
